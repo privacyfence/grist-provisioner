@@ -5,6 +5,7 @@ One row per doc. Open only the rows that match your task.
 ## Project
 
 - [README](../README.md) - what the service does, deployment, configuration, key handling, messages and design decisions; read when you need behaviour, settings or the reasons behind a design choice.
+- [Architecture](architecture.md) - the generated SysML diagram of the parts and their dependencies; read when you change module boundaries (generated from `sysml/model/`, never edit by hand).
 - [Changelog](../CHANGELOG.md) - the released and unreleased changes; read when you add a user-visible change or prepare a release.
 
 ## Specs

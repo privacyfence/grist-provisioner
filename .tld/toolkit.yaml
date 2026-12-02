@@ -33,3 +33,12 @@ ci:
       notes: "workflow_dispatch works only once the workflow is on main. It never publishes. Never push a release tag from a session."
 stacks:
   - python
+roles:
+  required:
+    - role: test-architect
+      at: [make_plan]
+      blocking: false
+spec:
+  version: "2.1.0"
+sysml:
+  subset: 1

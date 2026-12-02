@@ -5,9 +5,10 @@ tld:
 project:
   name: Grist provisioner
 docs:
+  index: docs/README.md
   must_read:
     - README.md
-  plan_dir: docs
+  plan_dir: docs/plans/
   changelog:
     file: CHANGELOG.md
     section: "## [Unreleased]"
